@@ -1,5 +1,9 @@
 # Novedades de Mitap
 
+## 1.1.3 — diciembre 2026
+- **Compartir Mitap** ahora manda una imagen con lo que hace la app y el enlace para descargarla.
+- Al cargar quién puso plata en una juntada, la ayuda nombra el botón correcto.
+
 ## 1.1.2 — noviembre 2026
 - Comprar Mitap Pro ya no se queda sin responder si Google Play se actualizó con la app abierta: Mitap se vuelve a conectar solo y, si no puede, te avisa para que pruebes de nuevo.
 - Si Google Play falla un momento, Mitap Pro no se pierde.
